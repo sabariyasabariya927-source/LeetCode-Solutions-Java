@@ -15,6 +15,7 @@ My Java solutions for LeetCode problems
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0023-merge-k-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0083-remove-duplicates-from-sorted-list) |
@@ -31,6 +32,7 @@ My Java solutions for LeetCode problems
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0148-sort-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0148-sort-list) |
 | [0876-middle-of-the-linked-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0876-middle-of-the-linked-list) |
 ## Divide and Conquer
