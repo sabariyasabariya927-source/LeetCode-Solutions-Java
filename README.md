@@ -19,6 +19,7 @@ My Java solutions for LeetCode problems
 | [0021-merge-two-sorted-lists](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0023-merge-k-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0143-reorder-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0237-delete-node-in-a-linked-list) |
@@ -27,12 +28,14 @@ My Java solutions for LeetCode problems
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0021-merge-two-sorted-lists) |
+| [0143-reorder-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0143-reorder-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0148-sort-list) |
 | [0876-middle-of-the-linked-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0876-middle-of-the-linked-list) |
 ## Divide and Conquer
@@ -113,4 +116,8 @@ My Java solutions for LeetCode problems
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0509-fibonacci-number) |
+## Stack
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
