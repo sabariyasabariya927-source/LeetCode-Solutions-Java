@@ -8,6 +8,7 @@ My Java solutions for LeetCode problems
 | ------- |
 | [0001-two-sum](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0204-count-primes) |
 ## Hash Table
@@ -38,6 +39,7 @@ My Java solutions for LeetCode problems
 | ------- |
 | [0015-3sum](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0075-sort-colors](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0075-sort-colors) |
 | [0143-reorder-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -51,6 +53,7 @@ My Java solutions for LeetCode problems
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0148-sort-list) |
 ## Merge Sort
 |  |
@@ -129,4 +132,12 @@ My Java solutions for LeetCode problems
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
