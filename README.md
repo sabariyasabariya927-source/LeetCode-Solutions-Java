@@ -11,6 +11,7 @@ My Java solutions for LeetCode problems
 | [0075-sort-colors](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0204-count-primes) |
+| [0283-move-zeroes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,6 +44,7 @@ My Java solutions for LeetCode problems
 | [0143-reorder-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0876-middle-of-the-linked-list) |
 ## Divide and Conquer
 |  |
