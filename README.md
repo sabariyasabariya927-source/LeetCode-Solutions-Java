@@ -13,6 +13,7 @@ My Java solutions for LeetCode problems
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
