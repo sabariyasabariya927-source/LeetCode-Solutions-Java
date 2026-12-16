@@ -14,10 +14,12 @@ My Java solutions for LeetCode problems
 | [0204-count-primes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0485-max-consecutive-ones) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0001-two-sum) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Linked List
 |  |
 | ------- |
@@ -74,6 +76,7 @@ My Java solutions for LeetCode problems
 |  |
 | ------- |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
