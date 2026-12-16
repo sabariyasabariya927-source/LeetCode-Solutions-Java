@@ -152,4 +152,8 @@ My Java solutions for LeetCode problems
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0011-container-with-most-water) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
