@@ -7,7 +7,7 @@ class Solution {
             s[m]=s[e];
             s[e]=t;
             m++;
-           e--;
+            e--;
        }
     }
 }
