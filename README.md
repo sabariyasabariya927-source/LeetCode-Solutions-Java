@@ -14,6 +14,7 @@ My Java solutions for LeetCode problems
 | [0204-count-primes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0485-max-consecutive-ones) |
+| [0713-subarray-product-less-than-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0713-subarray-product-less-than-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
 |  |
@@ -76,6 +77,7 @@ My Java solutions for LeetCode problems
 ## Sliding Window
 |  |
 | ------- |
+| [0713-subarray-product-less-than-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0713-subarray-product-less-than-k) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Heap (Priority Queue)
@@ -143,6 +145,7 @@ My Java solutions for LeetCode problems
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0713-subarray-product-less-than-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0713-subarray-product-less-than-k) |
 ## Quicksort
 |  |
 | ------- |
@@ -162,4 +165,8 @@ My Java solutions for LeetCode problems
 | [0595-big-countries](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/1683-invalid-tweets) |
+## Prefix Sum
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
