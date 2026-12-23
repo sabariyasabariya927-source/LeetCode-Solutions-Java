@@ -14,12 +14,14 @@ My Java solutions for LeetCode problems
 | [0204-count-primes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0496-next-greater-element-i) |
 | [0713-subarray-product-less-than-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0713-subarray-product-less-than-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0001-two-sum) |
+| [0496-next-greater-element-i](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0496-next-greater-element-i) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Linked List
 |  |
@@ -143,6 +145,7 @@ My Java solutions for LeetCode problems
 | ------- |
 | [0143-reorder-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0143-reorder-list) |
 | [0227-basic-calculator-ii](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0227-basic-calculator-ii) |
+| [0496-next-greater-element-i](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0496-next-greater-element-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -171,4 +174,8 @@ My Java solutions for LeetCode problems
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0713-subarray-product-less-than-k) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
