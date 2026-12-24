@@ -49,6 +49,7 @@ My Java solutions for LeetCode problems
 | [0015-3sum](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0075-sort-colors](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -74,6 +75,7 @@ My Java solutions for LeetCode problems
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0125-valid-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0227-basic-calculator-ii) |
 | [0344-reverse-string](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0344-reverse-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
