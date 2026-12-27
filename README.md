@@ -15,6 +15,7 @@ My Java solutions for LeetCode problems
 | [0283-move-zeroes](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0496-next-greater-element-i) |
+| [0560-subarray-sum-equals-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0713-subarray-product-less-than-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
@@ -22,6 +23,7 @@ My Java solutions for LeetCode problems
 | ------- |
 | [0001-two-sum](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0001-two-sum) |
 | [0496-next-greater-element-i](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0496-next-greater-element-i) |
+| [0560-subarray-sum-equals-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0560-subarray-sum-equals-k) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Linked List
 |  |
@@ -175,6 +177,7 @@ My Java solutions for LeetCode problems
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/sabariyasabariya927-source/LeetCode-Solutions-Java/tree/master/0713-subarray-product-less-than-k) |
 ## Monotonic Stack
 |  |
